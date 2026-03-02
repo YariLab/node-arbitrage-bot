@@ -1,0 +1,16 @@
+{
+  "BINANCE_API_KEY": "",
+  "BINANCE_API_SECRET": "",
+  "CHAINS": [
+    ["USDT", "TRX", "WIN", "USDT"],
+    ["USDT", "WIN", "TRX", "USDT"],
+    ["USDT", "BNB", "TRX", "USDT"],
+    ["USDT", "TRX", "BNB", "USDT"],
+    ["USDT", "ETH", "HOT", "USDT"],
+    ["USDT", "HOT", "ETH", "USDT"],
+    ["USDT", "BNB", "WIN", "USDT"],
+    ["USDT", "WIN", "BNB", "USDT"],
+    ["USDT", "ETH", "DENT", "USDT"],
+    ["USDT", "DENT", "ETH", "USDT"]
+  ]
+}
